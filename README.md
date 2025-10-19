@@ -77,7 +77,7 @@ Reflect on how these industries/roles align with your skills, interests, and val
 - Alignment with my values:
 - I value integrity,safety,teamwork, amd innovation- all of which are crucial in the aviation and technology sectors.
 
-  Identify any gaps or areas for further exploration.
+Identify any gaps or areas for further exploration.
 
 - I have identified several key areas where I need to gain more knowledge,practical experience, and exposure to strenthen my future career prospects.
   1. Technical knowledge and Practical experience (hands-on experience)
